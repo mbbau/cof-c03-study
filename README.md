@@ -27,6 +27,7 @@ Formato: 100 preguntas (opción múltiple y selección múltiple), 115 minutos, 
 
 ```
 PLAN.md            plan día por día y criterio para reservar el examen
+scripts/           crea los issues a partir de PLAN.md
 labs/              código de cada lab
 lessons/           lecciones (skill teach)
 reference/         fichas de repaso
