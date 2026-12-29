@@ -1,0 +1,14 @@
+# Material de terceros: queda solo en la máquina local, no se publica
+recursos/
+
+# Credenciales de Snowflake
+.env
+*.p8
+*.pem
+connections.toml
+config.toml
+.snowflake/
+
+__pycache__/
+.venv/
+~$*
