@@ -1,6 +1,6 @@
 # COF-C03 Study Plan
 
-Plan de estudio y labs para la certificación **Snowflake SnowPro Core (COF-C03)**. Fecha objetivo: **15/01/2027**.
+Plan de estudio y labs para la certificación **Snowflake SnowPro Core (COF-C03)**. Plan de 4 semanas (04/01 – 29/01/2027), detallado en [PLAN.md](PLAN.md).
 
 Usa el mismo método que [ccar-f-study](https://github.com/mbbau/ccar-f-study).
 
@@ -26,6 +26,7 @@ Formato: 100 preguntas (opción múltiple y selección múltiple), 115 minutos, 
 ## Estructura
 
 ```
+PLAN.md            plan día por día y criterio para reservar el examen
 labs/              código de cada lab
 lessons/           lecciones (skill teach)
 reference/         fichas de repaso
